@@ -1,0 +1,137 @@
+{
+  "generated_for_date": "2026-10-30",
+  "days_warning": 30,
+  "summary": {
+    "total": 8,
+    "ok": 4,
+    "warning": 1,
+    "expired": 3,
+    "weak_algorithm": 2,
+    "weak_key": 1
+  },
+  "issuer_statistics": {
+    "Let's Encrypt": 2,
+    "DigiCert": 2,
+    "Legacy CA": 2,
+    "Sectigo": 2
+  },
+  "certificates": [
+    {
+      "domain": "expired.example.invalid",
+      "issuer": "DigiCert",
+      "valid_from": "2025-09-01",
+      "valid_to": "2026-09-20",
+      "days_left": -40,
+      "status": "EXPIRED",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "key_length": 2048,
+      "weak_signature": false,
+      "weak_key": false,
+      "notes": [
+        "прострочений 40 дн. тому"
+      ]
+    },
+    {
+      "domain": "soon.example.invalid",
+      "issuer": "Let's Encrypt",
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-10-10",
+      "days_left": -20,
+      "status": "EXPIRED",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "key_length": 2048,
+      "weak_signature": false,
+      "weak_key": false,
+      "notes": [
+        "прострочений 20 дн. тому"
+      ]
+    },
+    {
+      "domain": "warning-edge.example.invalid",
+      "issuer": "DigiCert",
+      "valid_from": "2026-06-15",
+      "valid_to": "2026-10-27",
+      "days_left": -3,
+      "status": "EXPIRED",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "key_length": 2048,
+      "weak_signature": false,
+      "weak_key": false,
+      "notes": [
+        "прострочений 3 дн. тому"
+      ]
+    },
+    {
+      "domain": "ok.example.invalid",
+      "issuer": "Let's Encrypt",
+      "valid_from": "2026-08-01",
+      "valid_to": "2026-11-29",
+      "days_left": 30,
+      "status": "WARNING",
+      "signature_algorithm": "sha256WithRSAEncryption",
+      "key_length": 2048,
+      "weak_signature": false,
+      "weak_key": false,
+      "notes": [
+        "спливає через 30 дн."
+      ]
+    },
+    {
+      "domain": "ecdsa.example.invalid",
+      "issuer": "Sectigo",
+      "valid_from": "2026-06-01",
+      "valid_to": "2026-12-01",
+      "days_left": 32,
+      "status": "OK",
+      "signature_algorithm": "ecdsa-with-SHA256",
+      "key_length": 256,
+      "weak_signature": false,
+      "weak_key": false,
+      "notes": []
+    },
+    {
+      "domain": "weak-sha1.example.invalid",
+      "issuer": "Legacy CA",
+      "valid_from": "2026-01-01",
+      "valid_to": "2027-01-01",
+      "days_left": 63,
+      "status": "OK",
+      "signature_algorithm": "sha1WithRSAEncryption",
+      "key_length": 2048,
+      "weak_signature": true,
+      "weak_key": false,
+      "notes": [
+        "застарілий алгоритм підпису"
+      ]
+    },
+    {
+      "domain": "weak-md5.example.invalid",
+      "issuer": "Legacy CA",
+      "valid_from": "2026-02-01",
+      "valid_to": "2027-02-01",
+      "days_left": 94,
+      "status": "OK",
+      "signature_algorithm": "md5WithRSAEncryption",
+      "key_length": 1024,
+      "weak_signature": true,
+      "weak_key": true,
+      "notes": [
+        "застарілий алгоритм підпису",
+        "короткий RSA-ключ (1024 біт)"
+      ]
+    },
+    {
+      "domain": "later.example.invalid",
+      "issuer": "Sectigo",
+      "valid_from": "2026-09-01",
+      "valid_to": "2027-09-01",
+      "days_left": 306,
+      "status": "OK",
+      "signature_algorithm": "sha384WithRSAEncryption",
+      "key_length": 4096,
+      "weak_signature": false,
+      "weak_key": false,
+      "notes": []
+    }
+  ]
+}

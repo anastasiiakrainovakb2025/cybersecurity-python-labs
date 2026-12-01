@@ -26,7 +26,9 @@ def log_event(func):
         result = func(username, password)
         status = "success" if result else "failure"
 
-        log_username = username.strip() if (username and username.strip()) else "<EMPTY>"
+        log_username = (
+            username.strip() if (username and username.strip()) else "<EMPTY>"
+        )
 
         entry = {
             "event": "login",
@@ -59,7 +61,7 @@ users_to_register = [
     ("web_developer", "Ransomwar3@Protect_123"),
     ("api_consumer", "Bug@B0unty_2023"),
     ("test_user1", "ValidPass#2023"),
-    ("jdjdjdjdjdjdjd",""), 
+    ("jdjdjdjdjdjdjd", ""),
 ]
 
 
@@ -73,7 +75,9 @@ def create_users(users_list):
             p_show = password if (password and password.strip()) else "<EMPTY>"
 
             if not user or not user.strip() or not password or not password.strip():
-                print(f"[REGISTRATION ERROR]: Cannot register user='{u_show}', pass='{p_show}' -> Fields cannot be empty!")
+                print(
+                    f"[REGISTRATION ERROR]: Cannot register user='{u_show}', pass='{p_show}' -> Fields cannot be empty!"
+                )
                 continue
 
             try:

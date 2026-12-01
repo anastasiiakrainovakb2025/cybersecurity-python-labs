@@ -6,11 +6,36 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), "../../"
 from shared.student import GROUP_NAME, STUDENT_NAME, VARIANT_NUMBER
 
 users = {
-    "iot_specialist": {"role": "iot_security", "clearance": 3, "department": "IoT", "active": True},
-    "mobile_analyst": {"role": "mobile_security", "clearance": 3, "department": "Mobile", "active": True},
-    "web_developer": {"role": "web_developer", "clearance": 2, "department": "Web", "active": True},
-    "api_consumer": {"role": "api_user", "clearance": 2, "department": "Integration", "active": True},
-    "demo_account": {"role": "demonstration", "clearance": 1, "department": "Demo", "active": False},
+    "iot_specialist": {
+        "role": "iot_security",
+        "clearance": 3,
+        "department": "IoT",
+        "active": True,
+    },
+    "mobile_analyst": {
+        "role": "mobile_security",
+        "clearance": 3,
+        "department": "Mobile",
+        "active": True,
+    },
+    "web_developer": {
+        "role": "web_developer",
+        "clearance": 2,
+        "department": "Web",
+        "active": True,
+    },
+    "api_consumer": {
+        "role": "api_user",
+        "clearance": 2,
+        "department": "Integration",
+        "active": True,
+    },
+    "demo_account": {
+        "role": "demonstration",
+        "clearance": 1,
+        "department": "Demo",
+        "active": False,
+    },
 }
 
 resources = [
@@ -41,7 +66,9 @@ def run_task2():
         print(f"Ресурс: {res_name:<25} | Рівень: {level_text}")
 
     print("\n[ 2. Перевірка доступу ]")
-    check_users_list = list(users.keys()) + ["compromised_device"]  #test forbidden user
+    check_users_list = list(users.keys()) + [
+        "compromised_device"
+    ]  # test forbidden user
 
     for user_id in check_users_list:
         for res_name, res_level in resources:
